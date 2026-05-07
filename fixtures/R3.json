@@ -1,0 +1,505 @@
+{
+  "description": "late-night-only R3",
+  "messages": [
+    {
+      "timestamp": "2026-04-01T00:08:00",
+      "sender": "partner",
+      "text_length": 6
+    },
+    {
+      "timestamp": "2026-04-01T00:44:00",
+      "sender": "partner",
+      "text_length": 15
+    },
+    {
+      "timestamp": "2026-04-01T01:00:00",
+      "sender": "partner",
+      "text_length": 6
+    },
+    {
+      "timestamp": "2026-04-01T01:24:00",
+      "sender": "partner",
+      "text_length": 27
+    },
+    {
+      "timestamp": "2026-04-01T01:55:00",
+      "sender": "partner",
+      "text_length": 8
+    },
+    {
+      "timestamp": "2026-04-01T09:32:00",
+      "sender": "you",
+      "text_length": 21
+    },
+    {
+      "timestamp": "2026-04-01T17:42:00",
+      "sender": "you",
+      "text_length": 27
+    },
+    {
+      "timestamp": "2026-04-01T23:32:00",
+      "sender": "partner",
+      "text_length": 14
+    },
+    {
+      "timestamp": "2026-04-02T08:35:00",
+      "sender": "you",
+      "text_length": 15
+    },
+    {
+      "timestamp": "2026-04-02T22:12:00",
+      "sender": "partner",
+      "text_length": 18
+    },
+    {
+      "timestamp": "2026-04-02T23:52:00",
+      "sender": "partner",
+      "text_length": 28
+    },
+    {
+      "timestamp": "2026-04-03T00:34:00",
+      "sender": "partner",
+      "text_length": 23
+    },
+    {
+      "timestamp": "2026-04-03T01:58:00",
+      "sender": "partner",
+      "text_length": 27
+    },
+    {
+      "timestamp": "2026-04-03T17:02:00",
+      "sender": "you",
+      "text_length": 14
+    },
+    {
+      "timestamp": "2026-04-03T23:37:00",
+      "sender": "partner",
+      "text_length": 21
+    },
+    {
+      "timestamp": "2026-04-04T00:26:00",
+      "sender": "partner",
+      "text_length": 6
+    },
+    {
+      "timestamp": "2026-04-04T00:48:00",
+      "sender": "partner",
+      "text_length": 26
+    },
+    {
+      "timestamp": "2026-04-04T02:07:00",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-04T08:33:00",
+      "sender": "you",
+      "text_length": 11
+    },
+    {
+      "timestamp": "2026-04-04T12:00:00",
+      "sender": "you",
+      "text_length": 7
+    },
+    {
+      "timestamp": "2026-04-04T20:08:00",
+      "sender": "you",
+      "text_length": 5
+    },
+    {
+      "timestamp": "2026-04-04T23:37:00",
+      "sender": "partner",
+      "text_length": 7
+    },
+    {
+      "timestamp": "2026-04-04T23:58:00",
+      "sender": "partner",
+      "text_length": 24
+    },
+    {
+      "timestamp": "2026-04-05T00:22:00",
+      "sender": "partner",
+      "text_length": 22
+    },
+    {
+      "timestamp": "2026-04-05T00:49:00",
+      "sender": "partner",
+      "text_length": 5
+    },
+    {
+      "timestamp": "2026-04-05T01:15:00",
+      "sender": "partner",
+      "text_length": 14
+    },
+    {
+      "timestamp": "2026-04-05T01:33:00",
+      "sender": "partner",
+      "text_length": 18
+    },
+    {
+      "timestamp": "2026-04-05T08:49:00",
+      "sender": "you",
+      "text_length": 23
+    },
+    {
+      "timestamp": "2026-04-05T22:54:00",
+      "sender": "partner",
+      "text_length": 25
+    },
+    {
+      "timestamp": "2026-04-05T23:02:00",
+      "sender": "partner",
+      "text_length": 15
+    },
+    {
+      "timestamp": "2026-04-05T23:45:00",
+      "sender": "partner",
+      "text_length": 20
+    },
+    {
+      "timestamp": "2026-04-06T00:37:00",
+      "sender": "partner",
+      "text_length": 15
+    },
+    {
+      "timestamp": "2026-04-06T01:34:00",
+      "sender": "partner",
+      "text_length": 17
+    },
+    {
+      "timestamp": "2026-04-06T01:54:00",
+      "sender": "partner",
+      "text_length": 24
+    },
+    {
+      "timestamp": "2026-04-06T02:50:00",
+      "sender": "partner",
+      "text_length": 13
+    },
+    {
+      "timestamp": "2026-04-06T09:01:00",
+      "sender": "you",
+      "text_length": 8
+    },
+    {
+      "timestamp": "2026-04-06T18:53:00",
+      "sender": "you",
+      "text_length": 12
+    },
+    {
+      "timestamp": "2026-04-06T21:36:00",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-06T23:00:00",
+      "sender": "partner",
+      "text_length": 27
+    },
+    {
+      "timestamp": "2026-04-06T23:13:00",
+      "sender": "partner",
+      "text_length": 13
+    },
+    {
+      "timestamp": "2026-04-06T23:55:00",
+      "sender": "partner",
+      "text_length": 17
+    },
+    {
+      "timestamp": "2026-04-07T00:41:00",
+      "sender": "partner",
+      "text_length": 24
+    },
+    {
+      "timestamp": "2026-04-07T01:28:00",
+      "sender": "partner",
+      "text_length": 9
+    },
+    {
+      "timestamp": "2026-04-07T10:26:00",
+      "sender": "you",
+      "text_length": 27
+    },
+    {
+      "timestamp": "2026-04-07T14:29:00",
+      "sender": "you",
+      "text_length": 5
+    },
+    {
+      "timestamp": "2026-04-07T14:32:00",
+      "sender": "you",
+      "text_length": 12
+    },
+    {
+      "timestamp": "2026-04-07T16:19:00",
+      "sender": "you",
+      "text_length": 22
+    },
+    {
+      "timestamp": "2026-04-07T18:49:00",
+      "sender": "you",
+      "text_length": 7
+    },
+    {
+      "timestamp": "2026-04-07T22:53:00",
+      "sender": "partner",
+      "text_length": 24
+    },
+    {
+      "timestamp": "2026-04-08T00:22:00",
+      "sender": "partner",
+      "text_length": 17
+    },
+    {
+      "timestamp": "2026-04-08T01:26:00",
+      "sender": "partner",
+      "text_length": 9
+    },
+    {
+      "timestamp": "2026-04-08T02:03:00",
+      "sender": "partner",
+      "text_length": 29
+    },
+    {
+      "timestamp": "2026-04-08T08:22:00",
+      "sender": "you",
+      "text_length": 12
+    },
+    {
+      "timestamp": "2026-04-08T10:05:00",
+      "sender": "you",
+      "text_length": 15
+    },
+    {
+      "timestamp": "2026-04-08T22:00:00",
+      "sender": "partner",
+      "text_length": 20
+    },
+    {
+      "timestamp": "2026-04-09T02:59:00",
+      "sender": "partner",
+      "text_length": 27
+    },
+    {
+      "timestamp": "2026-04-09T12:29:00",
+      "sender": "you",
+      "text_length": 16
+    },
+    {
+      "timestamp": "2026-04-09T14:36:00",
+      "sender": "you",
+      "text_length": 6
+    },
+    {
+      "timestamp": "2026-04-09T15:25:00",
+      "sender": "you",
+      "text_length": 25
+    },
+    {
+      "timestamp": "2026-04-09T17:22:00",
+      "sender": "you",
+      "text_length": 22
+    },
+    {
+      "timestamp": "2026-04-09T17:46:00",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-09T23:35:00",
+      "sender": "partner",
+      "text_length": 28
+    },
+    {
+      "timestamp": "2026-04-10T01:23:00",
+      "sender": "partner",
+      "text_length": 13
+    },
+    {
+      "timestamp": "2026-04-10T01:40:00",
+      "sender": "partner",
+      "text_length": 23
+    },
+    {
+      "timestamp": "2026-04-10T02:17:00",
+      "sender": "partner",
+      "text_length": 21
+    },
+    {
+      "timestamp": "2026-04-10T18:59:00",
+      "sender": "you",
+      "text_length": 21
+    },
+    {
+      "timestamp": "2026-04-10T19:31:00",
+      "sender": "you",
+      "text_length": 5
+    },
+    {
+      "timestamp": "2026-04-10T23:21:00",
+      "sender": "partner",
+      "text_length": 26
+    },
+    {
+      "timestamp": "2026-04-10T23:32:00",
+      "sender": "partner",
+      "text_length": 12
+    },
+    {
+      "timestamp": "2026-04-10T23:55:00",
+      "sender": "partner",
+      "text_length": 22
+    },
+    {
+      "timestamp": "2026-04-11T00:20:00",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-11T00:26:00",
+      "sender": "partner",
+      "text_length": 6
+    },
+    {
+      "timestamp": "2026-04-11T00:34:00",
+      "sender": "partner",
+      "text_length": 8
+    },
+    {
+      "timestamp": "2026-04-11T00:43:00",
+      "sender": "partner",
+      "text_length": 16
+    },
+    {
+      "timestamp": "2026-04-11T01:06:00",
+      "sender": "partner",
+      "text_length": 24
+    },
+    {
+      "timestamp": "2026-04-11T01:18:00",
+      "sender": "partner",
+      "text_length": 23
+    },
+    {
+      "timestamp": "2026-04-11T01:19:00",
+      "sender": "partner",
+      "text_length": 18
+    },
+    {
+      "timestamp": "2026-04-11T01:48:00",
+      "sender": "partner",
+      "text_length": 17
+    },
+    {
+      "timestamp": "2026-04-11T01:51:00",
+      "sender": "partner",
+      "text_length": 21
+    },
+    {
+      "timestamp": "2026-04-11T01:57:00",
+      "sender": "partner",
+      "text_length": 9
+    },
+    {
+      "timestamp": "2026-04-11T10:52:00",
+      "sender": "you",
+      "text_length": 5
+    },
+    {
+      "timestamp": "2026-04-11T11:20:00",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-11T16:50:00",
+      "sender": "you",
+      "text_length": 17
+    },
+    {
+      "timestamp": "2026-04-11T17:56:00",
+      "sender": "you",
+      "text_length": 18
+    },
+    {
+      "timestamp": "2026-04-11T23:16:00",
+      "sender": "partner",
+      "text_length": 11
+    },
+    {
+      "timestamp": "2026-04-12T02:28:00",
+      "sender": "partner",
+      "text_length": 13
+    },
+    {
+      "timestamp": "2026-04-12T14:45:00",
+      "sender": "you",
+      "text_length": 30
+    },
+    {
+      "timestamp": "2026-04-12T23:11:00",
+      "sender": "partner",
+      "text_length": 6
+    },
+    {
+      "timestamp": "2026-04-12T23:21:00",
+      "sender": "partner",
+      "text_length": 12
+    },
+    {
+      "timestamp": "2026-04-13T00:26:00",
+      "sender": "partner",
+      "text_length": 14
+    },
+    {
+      "timestamp": "2026-04-13T00:36:00",
+      "sender": "partner",
+      "text_length": 8
+    },
+    {
+      "timestamp": "2026-04-13T00:56:00",
+      "sender": "partner",
+      "text_length": 5
+    },
+    {
+      "timestamp": "2026-04-13T02:30:00",
+      "sender": "partner",
+      "text_length": 24
+    },
+    {
+      "timestamp": "2026-04-13T22:09:00",
+      "sender": "partner",
+      "text_length": 12
+    },
+    {
+      "timestamp": "2026-04-13T22:51:00",
+      "sender": "partner",
+      "text_length": 27
+    },
+    {
+      "timestamp": "2026-04-13T23:04:00",
+      "sender": "partner",
+      "text_length": 20
+    },
+    {
+      "timestamp": "2026-04-14T00:18:00",
+      "sender": "partner",
+      "text_length": 8
+    },
+    {
+      "timestamp": "2026-04-14T01:15:00",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-14T01:41:00",
+      "sender": "partner",
+      "text_length": 7
+    },
+    {
+      "timestamp": "2026-04-14T01:55:00",
+      "sender": "partner",
+      "text_length": 21
+    }
+  ]
+}

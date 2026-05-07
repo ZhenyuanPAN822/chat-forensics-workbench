@@ -1,0 +1,2005 @@
+{
+  "description": "UC4 power-law-best",
+  "messages": [
+    {
+      "timestamp": "2026-04-01T09:40:57.941568",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-01T11:35:51.114335",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-01T12:23:39.084683",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-01T12:36:17.492068",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-01T13:33:08.443684",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-01T14:14:21.423539",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-01T15:44:35.087058",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-01T16:10:13.859985",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-01T16:42:40.658065",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-01T19:29:37.920603",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-01T20:50:32.318298",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-01T22:05:21.411101",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-01T22:43:05.609149",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-02T01:57:07.613503",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-02T02:29:01.214191",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-02T03:04:07.323206",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-02T04:34:44.316312",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-02T06:42:38.277507",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-02T06:51:05.404762",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-02T07:38:11.580198",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-02T08:21:33.870129",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-02T08:39:23.390931",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-02T09:12:05.349481",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-02T11:27:08.444338",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-02T11:57:18.416019",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-02T12:47:38.058570",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-02T13:19:27.648273",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-02T16:02:18.172540",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-02T16:44:23.240241",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-02T16:59:05.902399",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-02T17:33:08.172356",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-03T01:29:49.053077",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-03T02:21:17.489553",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-03T02:45:32.798573",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-03T19:35:57.116490",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-03T19:55:21.287008",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-04T03:27:30.530925",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-04T04:23:49.111736",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-04T05:04:27.982190",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-04T07:18:18.053351",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-04T07:31:54.656595",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-04T09:25:22.193603",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-04T10:10:07.842284",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-04T18:48:21.581153",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-04T19:18:43.964025",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-04T20:18:30.979258",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-04T20:53:43.397406",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-04T21:32:41.940830",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-04T22:30:51.374722",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-04T23:54:12.899603",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-05T01:16:42.934385",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-05T02:59:53.337637",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-05T03:42:41.630500",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-05T05:05:42.207527",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-05T09:41:14.744306",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-05T10:22:11.790756",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-05T11:31:20.971371",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-05T11:59:29.436238",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-05T12:44:26.160050",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-05T18:37:45.733163",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-05T22:09:06.356441",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-06T00:29:01.742898",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-06T01:00:18.758637",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-06T01:41:58.264724",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-06T10:11:06.249719",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-06T10:44:17.644055",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-06T11:17:23.887637",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-06T12:08:56.491320",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-06T12:19:07.117359",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-06T13:26:38.395295",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-06T14:39:04.384389",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-06T15:06:51.378779",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-06T18:48:25.417496",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-06T20:30:44.139923",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-06T21:01:44.745665",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-06T21:35:48.289357",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-06T21:49:00.615385",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-06T22:26:44.593694",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-06T23:00:52.304023",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-06T23:52:40.257768",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-07T00:26:43.341912",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-07T03:57:51.023396",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-07T07:16:26.686123",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-07T21:08:30.709897",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-07T23:06:25.056115",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-07T23:56:33.182283",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-08T00:06:43.637417",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-08T02:03:54.586234",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-08T03:14:50.316331",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-08T03:31:10.719055",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-08T05:01:49.230440",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-08T06:00:44.951485",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-08T06:56:16.802877",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-08T08:58:43.856310",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-08T10:33:56.308150",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-08T13:01:03.435352",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-08T13:06:33.401432",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-08T14:03:04.472501",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-08T15:21:22.611608",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-08T15:55:52.550011",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-08T16:25:53.030835",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-08T17:06:03.715141",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-08T17:56:05.123803",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-08T19:17:19.179715",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-08T20:40:21.064585",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-09T00:34:09.716214",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-09T06:38:25.644603",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-09T11:06:41.885355",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-09T11:46:37.663873",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-09T13:08:56.641867",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-09T13:44:23.009171",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-09T14:17:03.270727",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-09T23:37:43.373959",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-10T00:51:34.038113",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-10T01:40:38.428719",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-10T02:39:20.922533",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-10T03:15:53.891506",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-10T03:50:38.019732",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-10T07:15:21.099375",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-10T07:47:36.746257",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-10T07:56:32.617002",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-10T09:43:35.459589",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-10T10:20:59.703909",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-10T10:58:10.468963",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-10T12:25:58.606117",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-10T16:17:26.769942",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-10T22:57:48.077428",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-11T05:16:36.810586",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-11T05:31:29.379450",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-11T06:07:44.481380",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-11T07:49:14.722402",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-11T09:29:49.561973",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-11T10:04:53.970735",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-11T10:50:14.267527",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-11T12:56:17.371611",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-11T13:30:42.634385",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-11T14:09:41.904150",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-11T15:00:19.668717",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-11T16:09:03.284037",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-11T16:31:16.583959",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-11T17:33:06.904884",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-11T18:28:59.262296",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-11T23:51:33.802905",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-12T00:27:09.365572",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-12T01:06:32.848902",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-12T01:57:49.312049",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-12T03:52:54.404467",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-12T05:32:03.512928",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-12T06:04:13.197530",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-12T06:54:28.150344",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-12T07:25:59.308517",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-12T10:08:54.926537",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-12T10:42:19.509863",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-12T11:14:24.858328",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-13T00:36:19.135326",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-13T01:51:48.709389",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-13T03:37:39.465596",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-13T04:43:11.005361",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-13T05:20:11.043402",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-13T06:01:40.143427",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-13T06:58:06.717116",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-13T09:04:58.622617",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-13T10:09:40.174000",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-13T10:55:59.435255",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-13T13:45:34.491698",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-13T17:16:19.538139",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-13T17:49:35.684386",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-13T18:53:41.473382",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-13T19:32:54.768403",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-13T20:36:59.345823",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-13T22:35:14.599764",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-13T22:39:13.800982",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-14T00:01:11.317245",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-14T00:16:25.323256",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-14T00:51:33.033628",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-14T03:13:01.352806",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-14T03:47:54.988132",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-14T05:10:25.725105",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-14T22:23:27.451970",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-15T01:32:05.897113",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-15T02:03:22.903657",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-15T03:19:38.577219",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-15T04:18:04.658617",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-15T06:19:51.602892",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-15T14:39:02.637411",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-15T15:19:12.925532",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-15T18:57:59.205572",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-15T19:28:55.043749",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-15T22:30:32.195401",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-15T23:33:24.564816",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-16T00:01:57.436152",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-16T01:50:05.462550",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-16T02:24:54.795649",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-16T03:14:55.418771",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-16T03:52:53.502746",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-16T04:35:20.282708",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-16T06:06:07.025993",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-16T06:12:32.416012",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-16T06:45:48.738063",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-16T07:20:36.869287",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-16T09:11:42.844318",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-16T10:55:40.922260",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-16T17:18:58.403439",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-16T18:00:11.988548",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-16T19:16:01.695302",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-16T20:02:31.768985",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-16T21:48:00.797121",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-16T22:02:54.868250",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-16T23:53:08.238468",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-17T00:49:35.746014",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-17T01:53:29.397364",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-17T02:28:14.078500",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-17T03:17:45.887994",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-17T05:04:46.427689",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-17T05:35:04.764336",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-17T06:07:49.892190",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-17T06:43:24.206070",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-17T07:42:16.353765",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-17T08:51:36.275832",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-17T09:50:08.713616",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-17T11:50:53.176156",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-17T13:04:52.571767",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-17T13:35:51.139971",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-17T15:17:45.156259",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-17T16:24:14.533066",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-17T17:32:00.210053",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-17T18:39:49.609883",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-18T01:47:48.627664",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-18T02:40:40.108441",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-18T04:25:08.700969",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-18T05:27:01.475927",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-18T06:31:21.617644",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-18T08:44:56.043402",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-18T14:27:05.216242",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-18T15:12:10.709290",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-18T16:39:13.874887",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-18T17:54:22.358488",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-18T19:57:57.554494",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-18T22:49:01.368320",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-18T23:25:40.760183",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-18T23:57:03.371132",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-19T01:15:38.928420",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-19T01:45:57.098613",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-19T05:46:26.468506",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-19T07:08:57.534481",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-19T07:52:52.780788",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-19T11:20:18.524047",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-19T19:11:48.848331",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-19T19:39:33.940254",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-19T20:17:20.054210",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-19T20:49:58.462947",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-19T21:24:48.781580",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-19T22:36:40.359233",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-20T03:42:41.400898",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-20T05:47:38.736037",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-20T06:49:35.424870",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-20T08:04:11.144442",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-20T08:37:18.083100",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-20T09:38:05.319879",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-20T10:54:05.388572",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-20T11:50:37.347000",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-20T15:33:06.042928",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-20T16:27:29.438939",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-20T18:04:40.792077",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-20T18:47:12.934783",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-20T22:00:16.939463",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-20T22:46:33.630453",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-20T23:36:23.698723",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-21T00:36:25.490301",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-21T02:31:30.495402",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-21T04:40:47.200741",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-21T05:18:18.072311",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-21T05:30:46.536722",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-21T08:30:53.603154",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-21T08:58:49.707983",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-21T10:57:35.750447",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-21T11:41:51.615615",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-21T13:01:21.720021",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-21T14:21:55.357618",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-21T21:13:06.174082",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-21T22:10:38.292763",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-22T00:14:53.977130",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-22T01:21:41.984998",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-22T09:26:57.700284",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-22T10:53:10.621790",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-22T15:01:09.304763",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-22T15:43:56.820876",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-22T17:16:11.607150",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-22T17:47:03.871053",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-22T19:25:25.172702",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-22T21:33:20.584805",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-22T22:53:59.826391",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-22T23:44:46.300467",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-23T00:22:29.494505",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-23T01:35:00.021147",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-23T02:06:52.711319",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-23T02:22:04.581794",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-23T06:35:13.543638",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-23T07:16:08.528337",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-23T08:24:18.985092",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-23T11:48:41.498460",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-23T12:38:50.775194",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-23T13:48:01.218267",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-23T14:24:12.892554",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-23T15:08:21.335191",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-23T18:23:12.302672",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-23T18:53:38.376290",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-23T19:26:39.598155",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-23T20:21:56.166813",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-23T21:35:36.523427",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-23T23:07:50.950409",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-23T23:47:15.841928",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-24T00:53:45.792873",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-24T01:06:55.299546",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-24T01:47:27.129451",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-24T02:28:10.220184",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-24T03:12:44.597809",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-24T10:08:56.619358",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-24T10:53:25.311406",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-24T11:27:03.166508",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-24T12:53:20.143907",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-24T13:27:03.132721",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-24T13:46:38.283043",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-24T14:20:06.932282",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-24T17:11:47.250298",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-24T17:43:19.113335",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-24T18:03:56.396349",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-24T20:59:39.453592",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-24T21:45:59.217623",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-24T22:23:22.336015",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-24T22:47:52.295705",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-24T23:24:32.869470",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-25T01:35:54.031763",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-25T02:35:46.643777",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-25T02:35:59.463014",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-25T07:47:52.611863",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-25T09:38:42.301518",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-25T16:51:25.582267",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-25T17:25:14.060748",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-25T17:55:36.221232",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-25T18:27:22.693720",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-25T19:09:32.469844",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-25T19:55:58.542008",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-25T23:03:14.515017",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-26T00:14:41.740398",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-26T01:44:09.751129",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-26T03:42:00.719625",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-26T10:35:56.122830",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-26T12:53:51.860057",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-26T13:25:54.308382",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-26T13:56:40.425036",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-26T14:27:19.861204",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-26T15:04:28.907102",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-26T16:28:17.936442",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-26T17:05:12.378903",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-26T17:28:27.646560",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-26T18:34:38.935027",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-26T22:11:58.985440",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-27T04:52:30.933437",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-27T06:58:07.832626",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-27T07:51:33.642127",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-27T08:59:46.781365",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-27T09:31:19.519903",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-27T10:04:33.636481",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-27T12:59:26.257837",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-27T13:38:09.033642",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-27T15:07:09.137702",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-27T15:41:51.950486",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-27T17:09:31.408380",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-27T17:44:33.818425",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-27T18:30:25.005473",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-27T19:44:50.148335",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-27T20:42:18.540603",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-27T21:04:06.289977",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-27T21:15:00.204809",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-27T22:53:13.000230",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-27T23:30:25.139157",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-28T02:59:43.361989",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-28T03:36:33.894373",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-28T08:02:00.180755",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-28T08:40:35.568036",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-28T09:12:04.532323",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-28T09:43:04.452250",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-28T11:57:13.127744",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-28T15:05:45.173752",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-28T16:26:05.491261",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-28T18:26:24.979790",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-28T21:51:27.409081",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-28T23:03:02.211187",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-28T23:34:11.941493",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-29T00:11:00.713765",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-29T00:47:57.813512",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-29T02:03:55.529335",
+      "sender": "you",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-29T02:36:13.432094",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-29T03:18:39.953895",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-29T03:50:21.786832",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-29T04:30:07.091993",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-29T05:16:09.076308",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-29T05:50:24.295830",
+      "sender": "partner",
+      "text_length": 10
+    },
+    {
+      "timestamp": "2026-04-29T07:14:21.573829",
+      "sender": "you",
+      "text_length": 10
+    }
+  ]
+}

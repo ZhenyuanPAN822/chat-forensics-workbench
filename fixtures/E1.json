@@ -1,0 +1,45 @@
+{
+  "description": "E1 only 8 messages",
+  "messages": [
+    {
+      "timestamp": "2026-04-01T09:00:00",
+      "sender": "you",
+      "text_length": 5
+    },
+    {
+      "timestamp": "2026-04-01T10:00:00",
+      "sender": "you",
+      "text_length": 5
+    },
+    {
+      "timestamp": "2026-04-01T11:00:00",
+      "sender": "you",
+      "text_length": 5
+    },
+    {
+      "timestamp": "2026-04-01T12:00:00",
+      "sender": "you",
+      "text_length": 5
+    },
+    {
+      "timestamp": "2026-04-01T13:00:00",
+      "sender": "you",
+      "text_length": 5
+    },
+    {
+      "timestamp": "2026-04-01T14:00:00",
+      "sender": "you",
+      "text_length": 5
+    },
+    {
+      "timestamp": "2026-04-01T15:00:00",
+      "sender": "you",
+      "text_length": 5
+    },
+    {
+      "timestamp": "2026-04-01T16:00:00",
+      "sender": "you",
+      "text_length": 5
+    }
+  ]
+}

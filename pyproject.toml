@@ -1,0 +1,19 @@
+[project]
+name = "chat-forensics-workbench"
+version = "0.1.0"
+description = "Local-first chat-log statistical-forensics workbench. K-S, M/M/1, Barabási heavy-tail, Granger, FFT, AIC."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Contributors"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["chat_forensics*"]

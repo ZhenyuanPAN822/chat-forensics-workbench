@@ -1,0 +1,7 @@
+{
+  "description": "V3 binomial known: k=15, n=20, p0=0.5; expected p~0.041",
+  "k": 15,
+  "n": 20,
+  "p0": 0.5,
+  "expected_p_approx": 0.041
+}
