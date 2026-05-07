@@ -1,47 +1,53 @@
-# Chat-Log Statistical Forensics Workbench
+# 聊天记录法医工作台
 
-English | [中文](README.zh-CN.md)
+[English](README.md) | 中文
 
-A local-first chat-log forensics workbench. Paste a chat-log export, get a statistical verdict on the conversation dynamics — backed by 7 published academic papers. Half-serious meme tool, not therapy.
+> 不算分,不卖鸡汤,不写"舔狗经济学",不画 K 线,不搬博弈论。
+> 把你的聊天记录扔进来,给你一份**有引用的统计学结论**。
+> 半严肃 meme 工具, 非心理咨询。
 
 ```bash
 python app.py
-# open http://127.0.0.1:8780
+# 打开 http://127.0.0.1:8780
 ```
 
-- **Pure Python stdlib** — zero runtime dependencies; one `python app.py` to start.
-- **Local-first** — your chat data never leaves your machine. No upload. No telemetry. No external assets at runtime.
-- **Bilingual** — English neutral-academic copy + 中文 meme-friendly copy on the same code.
-- **Citation-grounded** — every verdict cites at least one published paper.
+## 它做什么
 
-## What It Does
+吃一段聊天记录(微信/QQ 导出文本,或手动粘贴),用 6 个**教科书级**统计学方法做一份"法医报告":
 
-Takes a parsed chat-log (timestamps + sender labels) and runs six textbook statistical tests:
-
-| Module | Test | Citation |
+| 模块 | 检验 | 引用文献 |
 |---|---|---|
-| C1 | K-S test of reply-delay distribution vs Exponential null | Massey 1951; Barabási 2005 |
-| C2 | Exact two-sided binomial test of initiation imbalance | textbook |
-| C3 | DFT (FFT) of 24-hour partner-reply histogram | Cooley-Tukey 1965 |
-| C4 | AIC comparison of Exponential / Log-Normal / Power-law fits | Akaike 1974; Clauset 2009 |
-| C5 | M/M/1 queue-stability ρ = λ_you / μ_partner | Kleinrock 1975 |
-| C7 | Granger causality F-test (conditional on sample size) | Granger 1969 |
+| C1 | 回复延迟 K-S 检验 vs 指数分布 | Massey 1951; Barabási 2005 Nature |
+| C2 | 主动开启 二项检验 vs 50/50 | 教科书 |
+| C3 | TA 24 小时回复直方图的 DFT (FFT 频谱) | Cooley-Tukey 1965 |
+| C4 | 指数 / 对数正态 / 幂律 的 AIC 比较 | Akaike 1974; Clauset 2009 |
+| C5 | M/M/1 队列稳态 ρ = λ_你 / μ_TA | Kleinrock 1975 |
+| C7 | Granger 因果检验 (样本量足够时启用) | Granger 1969 |
 
-Each module produces: a numeric statistic, a p-value (where applicable), a confidence band (HIGH/MEDIUM/LOW based on sample size), and a verdict in 中文 + English.
+每个模块输出: 一个数值统计量、p 值、置信度 (HIGH/MEDIUM/LOW)、一句中文 + 英文 verdict。
 
-## Why This, Not "Sunk-Cost Calculator" or "K-Line for Relationships"
+## 为什么不是"舔狗经济学"
 
-This workbench deliberately avoids the saturated meme-niches of *沉没成本经济学*, *博弈论求婚策略*, and *K线/蜡烛图量化关系*. Instead it uses textbook statistical tests on event-timestamp data — which means the verdicts are reproducible, cite real papers, and are not made-up scoring.
+刻意避开了已经被玩烂的 *沉没成本经济学*、*博弈论求婚策略*、*K线/蜡烛图量化关系*。  
+本工具用的是**真统计学方法**,不是拍脑袋打分:K-S 检验、二项检验、FFT、AIC、M/M/1 ρ、Granger F 都有教科书出处,结论可复现。
 
-## Quick Start
+## 你能拿到什么
+
+- 一份 **Markdown 法医报告** (中英双语)
+- **JSON** 结构化导出 (方便接你自己的脚本)
+- **3 张 SVG** (回复延迟分布 + 24 小时频谱 + M/M/1 ρ 指针) 可截屏发朋友圈
+- 一句 **被论文背书的 verdict**, 比如:
+  > "M/M/1 ρ = λ_你/μ_TA = 4.50/0.75 = 6.00 ≥ 1。**系统不稳定** —— 你的消息比 TA 处理得快, 队列将无限增长 (Kleinrock 1975)。数据告诉你:你的服务器(TA)处理不过来你的请求(消息)。"
+
+## 快速开始
 
 ```bash
 python app.py
 ```
 
-Then open `http://127.0.0.1:8780`. Pick "Demo (合成 Fixture)" to see the pipeline run on a bundled bursty-pursuer fixture without uploading any of your own data.
+打开 `http://127.0.0.1:8780`,点击 **"看 Demo"** 卡 — 用合成 fixture 直接跑一次,不需要你的真实数据。
 
-For your own chat data, pick "Manual Paste" and paste lines like:
+要分析你自己的聊天:点 **"手动粘贴"**,粘贴格式如下:
 
 ```
 [2026-04-25 23:30] 你: 在吗
@@ -50,70 +56,70 @@ For your own chat data, pick "Manual Paste" and paste lines like:
 [2026-04-26 14:32] TA: 早
 ```
 
-## CLI Mode
+## 命令行模式
 
 ```bash
 python app.py --cli --log mychat.txt --source manual --lang zh --out report.md
 ```
 
-Flags:
-- `--source {auto,manual,wechat,qq}` — chat-log format
-- `--log path` — text file or fixture JSON
-- `--you-label "你"` `--partner-label "TA"` — sender labels (auto-detect if omitted)
-- `--lang {zh,en}` — output language
-- `--format {markdown,json}` — output format
-- `--granger-lags 3` — Granger F-test lag count
-- `--out path` — write to file (default stdout)
+可用参数:
+- `--source {auto,manual,wechat,qq}` — 聊天记录格式
+- `--log` — 文件路径或 fixture JSON
+- `--you-label "你"` `--partner-label "TA"` — 发送方标签 (留空自动识别)
+- `--lang {zh,en}` — 输出语言
+- `--format {markdown,json}` — 输出格式
+- `--granger-lags 3` — Granger 滞后阶数
+- `--out` — 输出文件路径 (默认 stdout)
 
-## Demo (no input needed)
+## 不输入也能看效果
 
 ```bash
 python scripts/smoke_test.py
 ```
 
-Runs the pipeline against 17 bundled fixtures and writes `sample_outputs/sample-report.md` and `.json`.
+会跑 17 个内置 fixture, 把示例输出写到 `sample_outputs/sample-report.md` 和 `.json`。
 
-## How It Works
+## 它怎么工作
 
 ```
-chat-log text → parse(format) → ChatStream(timestamps, senders)
-                                       │
-                                       ▼
-                             validate (reject if N<10)
-                                       │
-                       ┌───────────────┼────────────┬─────────────┐
-                       ▼               ▼            ▼             ▼
-                    C1 K-S          C2 binomial   C3 FFT       C4 AIC
-                       │               │            │             │
-                       └───────────────┼────────────┴─────────────┘
-                                       ▼
-                               C5 M/M/1 ρ + C7 Granger
-                                       │
-                                       ▼
-                            ForensicsReport (Markdown / JSON / SVG)
+聊天记录文本 → parse(格式) → ChatStream(时间戳, 发送方)
+                                  │
+                                  ▼
+                         校验 (N<10 拒绝)
+                                  │
+                ┌─────────────────┼─────────────┬──────────────┐
+                ▼                 ▼             ▼              ▼
+             C1 K-S            C2 二项检验   C3 FFT         C4 AIC
+                │                 │             │              │
+                └─────────────────┼─────────────┴──────────────┘
+                                  ▼
+                          C5 M/M/1 ρ + C7 Granger
+                                  │
+                                  ▼
+                       ForensicsReport (Markdown / JSON / SVG)
 ```
 
-## Privacy
+## 隐私
 
-- HTTP server binds to `127.0.0.1` only.
-- No outbound network calls anywhere in the codebase.
-- Message text is **never stored** — only timestamps + senders + text-length.
-- No telemetry. No analytics.
-- Synthetic-fixture default landing — no real data needed to see output.
+- HTTP 服务只绑定 `127.0.0.1` (本机回环)。
+- 代码里**没有任何**外部网络调用。
+- **不存储消息文本** — 只存时间戳、发送方、文本长度。
+- 无统计、无埋点。
+- 默认进入 demo (合成 fixture), 不需要你的真实数据。
 
-## Limitations
+## 局限
 
-- Works on observable timestamps, not message semantics. We do not analyze what was said, only when.
-- Statistical power requires ≥30 reply-delay events for a confident K-S verdict.
-- Granger causality results below 100 hour-bins are diagnostic only.
-- 微信/QQ export format may drift across versions; manual-paste fallback always works.
-- This is a **half-serious meme tool**. Conclusions describe data patterns; they are not relationship advice.
+- 我们看的是**时间戳**, 不是消息内容。不分析"TA 说了什么", 只分析"TA 什么时候说"。
+- K-S 检验需要 ≥30 个回复延迟样本才有效。
+- Granger 在小时桶 <100 时只作诊断, 不下结论。
+- 微信/QQ 的导出格式可能换版; 手动粘贴永远能用。
+- **半严肃 meme 工具**。结论只描述数据模式, 不是恋爱建议。
 
-## License
+## 许可证
 
-MIT.
+MIT。
 
-## Citations
+## 文献引用
 
 - Barabási, A.-L. (2005). The origin of bursts and heavy tails in human dynamics. *Nature*, 435, 207–211.
 - Kleinrock, L. (1975). *Queueing Systems, Volume I: Theory.* Wiley.
